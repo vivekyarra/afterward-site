@@ -1,0 +1,5 @@
+# Tells Jira that GitHub Pages is where this site runs for real visitors.
+deployments:
+  environmentMapping:
+    production:
+      - "github-pages"
